@@ -195,6 +195,6 @@ crates and similar. If depending on a git repository always do the following:
 
 [rustfmt configuration]: https://github.com/mullvad/mullvadvpn-app/blob/master/rustfmt.toml
 [main page]: ./README.md
-[Rust API guidelines]: https://rust-lang-nursery.github.io/api-guidelines/
+[Rust API guidelines]: https://rust-lang.github.io/api-guidelines/
 [unofficial guide to design patterns in Rust]: https://github.com/rust-unofficial/patterns
 [unofficial book about Rust macro design]: https://danielkeep.github.io/tlborm/book/
