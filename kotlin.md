@@ -21,9 +21,10 @@ Code should be self-explanatory. Before adding a comment, consider whether a bet
 or a smaller function would remove the need for it.
   - **Comments**: Explain why, not what. Use them for things the code cannot express,
   such as workarounds, non-obvious constraints, or links to relevant issues.
-  - **KDoc**: Only add it to a class, function, or property when the name and signature do
-  not tell the caller enough, for example about side effects, varying platform behaviour,
-  thrown exceptions, units, or the meaning of `null`.
+  - **KDoc**: Only add KDoc when the name and signature do not tell the caller enough. For
+  example, describe side effects, varying platform behaviour, thrown exceptions, or the
+  meaning of `null`. Never use regular comments instead of KDoc to document class,
+  function, or property declarations.
   - **Style**: Write full sentences that start with a capital letter and end with a period.
   A comment may also end with a URL, without a trailing period.
 
