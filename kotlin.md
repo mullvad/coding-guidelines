@@ -15,6 +15,19 @@ linters such as [detekt], but that can differ on a project basis.
 
 Also see the [main page] for general file format standards to follow.
 
+## Comments and documentation
+
+Code should be self-explanatory. Before adding a comment, consider whether a better name
+or a smaller function would remove the need for it.
+  - **Comments**: Explain why, not what. Use them for things the code cannot express,
+  such as workarounds, non-obvious constraints, or links to relevant issues.
+  - **KDoc**: Only add KDoc when the name and signature do not tell the caller enough. For
+  example, describe side effects, varying platform behaviour, thrown exceptions, or the
+  meaning of `null`. Never use regular comments instead of KDoc to document class,
+  function, or property declarations.
+  - **Style**: Write full sentences that start with a capital letter and end with a period.
+  A comment may also end with a URL, without a trailing period.
+
 ## CI
 
 All repositories containing Kotlin should have a CI pipeline that fails on compilation errors,
